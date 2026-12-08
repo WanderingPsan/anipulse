@@ -8,9 +8,9 @@
   "recommendation_rows": 270239,
   "titles_with_fewer_than_k": 37,
   "tag_overlap_at_10": 0.9325,
-  "coverage_of_recommendable": 0.9626,
-  "coverage_of_all_titles": 0.4507,
-  "build_runtime_seconds": 49.4,
+  "coverage_of_recommendable": 0.9625,
+  "coverage_of_all_titles": 0.4506,
+  "build_runtime_seconds": 52.8,
   "median_text_cosine": 0.075,
   "median_tag_cosine": 0.772,
   "spot_checks": {
